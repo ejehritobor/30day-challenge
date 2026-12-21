@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>HTML FORM</title>
+    </head>
+    <body>
+        <form action="/submit-form" method="post">
+          <fieldset>
+            <legend>Student Details</legend>
+            <p><label for="full name">Full Name</label>
+            <input type="full name" id="full name" required name="full name" placeholder="full name"></p>
+            <p></p><lebel for="email">Email</lebel>
+            <input type="email" id="email" required name="email" placeholder="email"></p>
+            <p><label for="passsword">Password</label>
+            <input type="password" id="password" name="passsword" required ></p>
+            <p><label for="date">Date of birth</label>
+            <input type="date" id="date" name="date" required></p>
+            <label for="course">Choose a course</label>
+            <select for="course" id="course">
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="javascript">JAVASCRIPT</option>
+            </select>
+         </fieldset>
+         <fieldset>
+            <legend>Gender</legend>
+             <label>
+              <input type="radio" id="gender" value="male">Male
+            </label>
+            <label>
+              <input type="radio" id="gender" value="female">Female
+            </label>
+         </fieldset>
+         <fieldset>
+            <legend>Interests</legend>
+             <input type="checkbox" id="coding" name="interest" value="coding">
+             <label for="coding">Coding</label>
+             <input type="checkbox" id="music" name="interest" value="music">
+             <label for="music">Music</label>
+             <input type="checkbox" id="sport" name="interest" value="sport">
+             <label for="sport">Sport</label>
+         </fieldset>
+         <label for="message">Message</label>
+         <textarea id="message" name="message" rows="10" cols="30"></textarea>
+         <button type="submit">Submit</button>
+        </form>
+    </body>
+
+</html>
